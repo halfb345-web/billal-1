@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VAULT X</string>
+    <string name="tagline">خزنتك الرقمية المشفّرة</string>
+
+    <string name="pin">رمز PIN</string>
+    <string name="password">كلمة مرور</string>
+    <string name="setup_title">إنشاء الخزنة</string>
+    <string name="setup_subtitle">اختر طريقة الدخول إلى خزنتك</string>
+    <string name="enter_pin">رمز PIN (من 4 إلى 8 أرقام)</string>
+    <string name="enter_password">كلمة المرور (8 أحرف على الأقل)</string>
+    <string name="confirm">تأكيد</string>
+    <string name="setup_warning">تنبيه: لا يمكن استرجاع الملفات إذا نسيت رمز الدخول. لا توجد نسخة من الرمز في أي مكان.</string>
+    <string name="create_vault">إنشاء الخزنة</string>
+    <string name="err_pin_format">رمز PIN يجب أن يكون من 4 إلى 8 أرقام</string>
+    <string name="err_password_short">كلمة المرور يجب أن تكون 8 أحرف على الأقل</string>
+    <string name="err_mismatch">الرمزان غير متطابقين</string>
+
+    <string name="unlock">فتح الخزنة</string>
+    <string name="unlock_with_fingerprint">الفتح بالبصمة</string>
+    <string name="err_wrong">رمز خاطئ. محاولات متبقية قبل القفل المؤقت: %1$d</string>
+    <string name="err_locked_out">محاولات كثيرة خاطئة. حاول بعد %1$d ثانية</string>
+    <string name="err_key_lost">مفتاح هذا الجهاز مفقود، لا يمكن فتح هذه البيانات هنا.</string>
+    <string name="fingerprint_title">فتح VAULT X</string>
+    <string name="fingerprint_enroll_title">تفعيل الفتح بالبصمة</string>
+    <string name="use_code">استعمال الرمز</string>
+    <string name="cancel">إلغاء</string>
+    <string name="fingerprint_reset">تمت إضافة بصمة جديدة للهاتف، لذلك أُوقف الفتح بالبصمة. فعّله من جديد في الإعدادات.</string>
+
+    <string name="status_open">الخزنة مفتوحة ومحمية بتشفير AES-256</string>
+    <string name="security_settings">إعدادات الحماية</string>
+    <string name="lock_now">قفل الآن</string>
+    <string name="stage_note">أقسام الصور والفيديو والألبومات تُضاف في المرحلة القادمة.</string>
+
+    <string name="settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="change_code">تغيير رمز الدخول</string>
+    <string name="fingerprint">الفتح بالبصمة</string>
+    <string name="fingerprint_unavailable">الهاتف لا يدعم بصمة قوية أو لا توجد بصمة مسجّلة</string>
+    <string name="auto_lock">القفل التلقائي بعد الخروج</string>
+    <string name="auto_lock_now">فوراً</string>
+    <string name="auto_lock_30s">بعد 30 ثانية</string>
+    <string name="auto_lock_1m">بعد دقيقة</string>
+    <string name="auto_lock_5m">بعد 5 دقائق</string>
+    <string name="failed_attempts">محاولات الدخول الفاشلة</string>
+    <string name="no_failed_attempts">لا توجد محاولات فاشلة</string>
+    <string name="clear_log">مسح السجل</string>
+    <string name="about">حول التطبيق</string>
+    <string name="about_text">VAULT X %1$s\nكل الملفات تُشفَّر على هاتفك فقط ولا تُرسل إلى أي خادم. مفاتيح التشفير محفوظة في Android Keystore.</string>
+
+    <string name="current_code">الرمز الحالي</string>
+    <string name="new_code_type">نوع الرمز الجديد</string>
+    <string name="new_code">الرمز الجديد</string>
+    <string name="save">حفظ</string>
+    <string name="err_current_wrong">الرمز الحالي خاطئ</string>
+    <string name="code_changed">تم تغيير رمز الدخول</string>
+</resources>
